@@ -3,3 +3,4 @@
 3. [Understanding Hot-Wire Anemometry](https://www.mouser.com/catalog/additional/ATS_Qpedia_Dec07_Understanding%20hot%20wire%20amemometry9.pdf)
 4. [Definition: Turbulence intensity](https://www.cfd-online.com/Wiki/Turbulence_intensity)
 5. [Turbulence Intensity Application Notes TSI](https://tsi.com/getmedia/e4a6ca26-ed87-48ed-8947-4a54857b91dc/TSI-141_Turbulence_Intensity_Measurements_US-web?ext=.pdf)
+6. [Luftqualität im OP-Saal: Wundinfektionen, RLT-Anlagen und Disziplin](https://www.krankenhaushygiene.de/ccUpload/upload/files/2018_11_13_DGKH-Stellungnahme_Luftqualit%C3%A4t-im-OP-Saal.pdf)
