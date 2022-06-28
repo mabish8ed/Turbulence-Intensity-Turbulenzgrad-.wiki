@@ -1,2 +1,3 @@
 1. [Jørgensen, F. E. (2001). How to measure turbulence with hot-wire anemometers: a practical guide. Dantec dynamics.](https://web.iitd.ac.in/~pmvs/courses/mel705/hotwire2.pdf)
 2. [Flow sensor Element](https://cdn-reichelt.de/documents/datenblatt/B400/FLW-122_DATENBLATT.pdf)
+3. [Understanding Hot-Wire Anemometry](https://www.mouser.com/catalog/additional/ATS_Qpedia_Dec07_Understanding%20hot%20wire%20amemometry9.pdf)
